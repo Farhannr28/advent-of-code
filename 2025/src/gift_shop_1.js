@@ -48,4 +48,4 @@ const giftShop = () => {
     }
 }
 
-giftShop()
+giftShop();
